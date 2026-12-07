@@ -1,0 +1,91 @@
+body {
+  font-family: Arial, sans-serif;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 16px;
+  background: #f4f6f8;
+  color: #222;
+}
+
+h1 {
+  font-size: 24px;
+}
+
+h2 {
+  font-size: 18px;
+  margin: 0 0 10px;
+}
+
+.block {
+  background: #fff;
+  border-radius: 6px;
+  padding: 14px;
+  margin-bottom: 14px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+textarea {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  margin: 6px 0 10px;
+  font-family: monospace;
+  font-size: 13px;
+}
+
+button {
+  padding: 6px 12px;
+  margin-right: 6px;
+  cursor: pointer;
+}
+
+.entities {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 12px;
+}
+
+.entities h3 {
+  font-size: 15px;
+  margin: 0 0 6px;
+}
+
+.entities ul {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 14px;
+}
+
+.empty {
+  color: #888;
+  font-size: 14px;
+}
+
+.stats {
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: #444;
+}
+
+.pre {
+  white-space: pre-wrap;
+  font-family: monospace;
+  font-size: 13px;
+  background: #fafafa;
+  border: 1px solid #e2e2e2;
+  padding: 10px;
+  min-height: 40px;
+}
+
+.search-row {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+mark {
+  background: #ffe066;
+  padding: 0 1px;
+}
