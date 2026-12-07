@@ -14,11 +14,11 @@
 
 1. «Найти данные» и «Очистить текст» на тестовом тексте:
 
-   ![Найти и очистить](screenshots/1_poisk_i_ochistka.png)
+   ![Найти и очистить](screenshots/1_poisk_i_ochistka.jpg)
 
 2. Живой поиск с подсветкой и счётчиком (поиск со спецсимволом `+7`):
 
-   ![Живой поиск](screenshots/2_podsvetka.png)
+   ![Живой поиск](screenshots/2_podsvetka.jpg)
 
 ## Файлы
 
